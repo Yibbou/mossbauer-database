@@ -1,8 +1,8 @@
 {
-  "doc_version": 12,
+  "doc_version": 13,
   "mda_series": "9.4",
   "updated": "2026-12-08",
-  "size_bytes": 34555322,
-  "sha256": "3006bdff53b138b39297b60d079137b844adcdfc947a1f565a36ef8c4e7b908e",
-  "signature": "Tm8P8oEl2hwp6P5az+f0pcQolrnwVKmSLZtB729Tc9KTMKQ1/hB6K/Rs+wnstmo8f8RSQu5Iuvz2mgn5zgpWDw=="
+  "size_bytes": 36178267,
+  "sha256": "2af345e22e31f4ca022b97b062d48884fff9c0b7f55457e201022ff8a2d6fc86",
+  "signature": "gweNZBVDM7I2e9P/lB/e12pRMWANWn4iZyjg7niLospBAT4eS34ZuNwCF9jTGJtSwvaK0+VLBVVzxhQg59o+CA=="
 }
